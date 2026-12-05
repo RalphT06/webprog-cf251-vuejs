@@ -16,22 +16,23 @@
   {{ message }}
 </div>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vue.js"></script>
-
-<h1>Example 'v-for' to create images and text</h1>
-<p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
-
 <div id="app">
-  <div>
-    <figure v-for="x in manyFoods">
-      <img v-bind:src="x.url">
-      <figcaption>{{ x.name }}</figcaption>
-    </figure>
-  </div>
-  
+    <h1>Vue Example</h1>
+    <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+    <div>
+      {{ message }}
+    </div>
 
-</div>
+    <h1>Example 'v-for' to create images and text</h1>
+    <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
+
+    <div class="meme-gallery">
+      <figure v-for="(x, index) in manyFoods" :key="index" class="meme-card">
+        <img :src="x.url" :alt="x.name" class="meme-img">
+        <figcaption>{{ x.name }}</figcaption>
+      </figure>
+    </div>
+  </div>
 
 <h1 style="text-align: center; font-size: 45px;">Personal Profile Web Page of Ralph Tonogbanua</h1>
 
@@ -88,6 +89,9 @@
   <div><img src="https://www.rollingstone.com/wp-content/uploads/2024/06/Beatles-Abbey-Road.jpg?w=1200" alt="Gallery Image 7" width="250" height="250"></div>
   <div><img src="https://upload.wikimedia.org/wikipedia/en/0/03/Olivia_Rodrigo_-_Guts.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Gallery Image 8" width="250" height="250"></div>  
 </div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="js/vue.js"></script>
 
 </body>
 </html>

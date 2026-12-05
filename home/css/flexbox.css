@@ -14,3 +14,23 @@
 .container2 div img {
   object-fit: cover;
 }
+
+.meme-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.meme-card {
+  margin: 0;
+  text-align: center;
+}
+
+.meme-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover; /* Crops edges neatly so images don't stretch or squish */
+  border-radius: 10px;
+  display: block;
+}
