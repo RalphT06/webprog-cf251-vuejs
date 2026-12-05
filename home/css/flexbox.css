@@ -41,7 +41,7 @@
   width: 180px;
   height: 180px;
   object-fit: cover;
-  border: 2px solid #000000;
+  border: 2px solid #f9f7fc;
   border-radius: 8px;
   display: block;
 }
