@@ -11,13 +11,14 @@ const app2 = Vue.createApp({
   data() {
     return {
       manyFoods: [
+        { name: 'Sushi', url: 'https://www.aquastar.com/wp-content/uploads/2025/03/Crab_Sushi_Roll-spaced.jpg' },
+        { name: 'Golden Curry', url: 'https://japan.recipetineats.com/wp-content/uploads/2021/12/Katsu_Curry_7011bsq.jpg' },
+        { name: 'Steak', url: 'https://www.cookingclassy.com/wp-content/uploads/2022/07/grilled-steak-15.jpg' },
+        { name: 'Takoyaki', url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMDOBQvjwF0TOjmSSRxxKih4qcU1rt-2WE3YD95Ir3djpp7JioB-2Uqd0&s=10' },
         { name: 'Kerwin Noha', url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeJdmjiGTjMh0BdvY79c9D8rj_CeLDTbxajQFzctAypnv1BDGrD7H7ncyT&s=10' },
-        { name: 'Emma', url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS03pLhXyAHrbajQ-A6VR019Bl0iJ4QU3v2jb52p2ecziZVKr5KEyrI0Q&s=10' },
-        { name: 'Greg', url: 'https://cdn-v2.meme.com/memes/greg-heffley-yearbook-photo-greg-heffley-before-and-after/greg-heffley-yearbook-photo-greg-heffley-before-and-after-greg-heffley-distorted-edit.webp' },
-        { name: 'House', url: 'https://imgs.search.brave.com/2MMrE3toUeqq_0Zp7HxelfJKbMVdEkYUStwFoI0NcNk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmt5/bS1jZG4uY29tL3Bo/b3Rvcy9pbWFnZXMv/b3JpZ2luYWwvMDAy/LzkxMy8yNzUvOWJj/LmpwZw' },
-        { name: 'Patrick', url: 'https://i.kym-cdn.com/photos/images/newsfeed/003/226/633/970.jpeg' },
-        { name: 'IShowSpeed', url: 'https://i.kym-cdn.com/photos/images/newsfeed/003/190/647/d8a.jpg' },
-        { name: 'Sabrina', url: 'https://i.kym-cdn.com/photos/images/newsfeed/003/147/770/b2b' }
+        { name: 'Empanada', url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwxWe6q4vkbyRJK_uuWcpvPrUHLAvG3OTO3itn0FaUXfC3Ql2wlfMyr9Tg&s=10' },
+        { name: 'Pizza', url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg/1280px-Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail' },
+        { name: 'Dubai Chocolate', url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIWCjkb6ao7QBKpd5YqBzET7yP4oss5tsGFRChlVdpwX0FO3zoJ_JdFGU&s=10' }
       ]
     }
   }
