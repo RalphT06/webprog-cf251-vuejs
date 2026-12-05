@@ -11,7 +11,6 @@ const app2 = Vue.createApp({
   data() {
     return {
       manyFoods: [
-        
         { name: 'Sushi', url: 'https://www.aquastar.com/wp-content/uploads/2025/03/Crab_Sushi_Roll-spaced.jpg' },
         { name: 'Golden Curry', url: 'https://japan.recipetineats.com/wp-content/uploads/2021/12/Katsu_Curry_7011bsq.jpg' },
         { name: 'Steak', url: 'https://www.cookingclassy.com/wp-content/uploads/2022/07/grilled-steak-15.jpg' },
