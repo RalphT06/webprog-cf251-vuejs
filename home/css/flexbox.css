@@ -41,13 +41,13 @@
   width: 180px;
   height: 180px;
   object-fit: cover;
-  border: 2px solid #D4F387;
+  border: 2px solid #000000;
   border-radius: 8px;
   display: block;
 }
 
 #app2 figcaption {
   margin-top: 8px;
-  color: #D4F387;
+  color: #2c0808;
   font-weight: bold;
 }
