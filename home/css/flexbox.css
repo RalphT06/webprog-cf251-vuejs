@@ -14,3 +14,40 @@
 .container2 div img {
   object-fit: cover;
 }
+#app2 {
+  border: 3px solid #4a2e6b;
+  border-radius: 16px;
+  padding: 20px;
+  background-color: #f9f7fc;
+}
+
+#app2 > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+#app2 figure {
+  margin: 0;
+  padding: 10px;
+  background-color: #4a2e6b;
+  border: 2px solid #D4F387;
+  border-radius: 12px;
+  text-align: center;
+}
+
+#app2 img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 2px solid #D4F387;
+  border-radius: 8px;
+  display: block;
+}
+
+#app2 figcaption {
+  margin-top: 8px;
+  color: #D4F387;
+  font-weight: bold;
+}
